@@ -1,0 +1,325 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\StudentManagementSystem.bundle.scp.css",
+      "PackagePath": "staticwebassets\\StudentManagementSystem.7cetiexh1r.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\21e32256-3ec9-42a6-9a8c-60aa69f8a381.jpeg",
+      "PackagePath": "staticwebassets\\images\\21e32256-3ec9-42a6-9a8c-60aa69f8a381.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\625e3985-6a40-41f9-8365-deafd26fe89b.jpeg",
+      "PackagePath": "staticwebassets\\images\\625e3985-6a40-41f9-8365-deafd26fe89b.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\76bbd1b5-d520-41e5-b36d-c35cae7b9a90.jpeg",
+      "PackagePath": "staticwebassets\\images\\76bbd1b5-d520-41e5-b36d-c35cae7b9a90.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\8126afa9-9627-4acb-b00e-2a1deed1cb03.jpeg",
+      "PackagePath": "staticwebassets\\images\\8126afa9-9627-4acb-b00e-2a1deed1cb03.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\boy.jpeg",
+      "PackagePath": "staticwebassets\\images\\boy.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\dea41c1d-b652-45b5-9a73-33e1e5dd5117.jpeg",
+      "PackagePath": "staticwebassets\\images\\dea41c1d-b652-45b5-9a73-33e1e5dd5117.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\df904473-7b4b-47f0-947f-de0d55afc615.jpeg",
+      "PackagePath": "staticwebassets\\images\\df904473-7b4b-47f0-947f-de0d55afc615.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\download (1).jpeg",
+      "PackagePath": "staticwebassets\\images\\download (1).jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\e2f77228-452a-4a29-961f-518bd45da00a.jpeg",
+      "PackagePath": "staticwebassets\\images\\e2f77228-452a-4a29-961f-518bd45da00a.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\girl.jpeg",
+      "PackagePath": "staticwebassets\\images\\girl.jpeg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\images\\home.jpg",
+      "PackagePath": "staticwebassets\\images\\home.jpg"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\iti summer training\\Nancy Nagy Zaky Hennawi\\Project_of_MVC\\StudentManagementSystem\\StudentManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.StudentManagementSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.StudentManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.StudentManagementSystem.props",
+      "PackagePath": "build\\StudentManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.StudentManagementSystem.props",
+      "PackagePath": "buildMultiTargeting\\StudentManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.StudentManagementSystem.props",
+      "PackagePath": "buildTransitive\\StudentManagementSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

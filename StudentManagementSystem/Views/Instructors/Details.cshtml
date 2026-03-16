@@ -1,0 +1,21 @@
+﻿@model StudentManagementSystem.Models.Instructor
+
+@{
+    ViewData["Title"] = "Instructor Details";
+}
+
+<h1>Instructor Details</h1>
+<hr />
+
+<div class="card shadow p-4 bg-light" style="max-width: 500px;">
+    <dl class="row">
+        <dt class="col-sm-4">Name</dt>
+        <dd class="col-sm-8">@Model.Name</dd>
+
+        <dt class="col-sm-4">Hire Date</dt>
+        <dd class="col-sm-8">@Model.HireDate.ToShortDateString()</dd>
+    </dl>
+
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Back</a>
+</div>

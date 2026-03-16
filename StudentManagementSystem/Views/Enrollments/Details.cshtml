@@ -1,0 +1,24 @@
+﻿@model StudentManagementSystem.Models.Enrollment
+
+@{
+    ViewData["Title"] = "Enrollment Details";
+}
+
+<h1>Enrollment Details</h1>
+<hr />
+
+<div class="card shadow p-4 bg-light" style="max-width: 500px;">
+    <dl class="row">
+        <dt class="col-sm-4">Student</dt>
+        <dd class="col-sm-8">@Model.Student?.Name</dd>
+
+        <dt class="col-sm-4">Course</dt>
+        <dd class="col-sm-8">@Model.Course?.Name</dd>
+
+        <dt class="col-sm-4">Grade</dt>
+        <dd class="col-sm-8">@Model.Grade</dd>
+    </dl>
+
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Back</a>
+</div>

@@ -1,0 +1,136 @@
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\favicon.ico
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\css\site.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation\LICENSE.md
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.min.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.min.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\js\site.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\LICENSE.txt
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\iti summer training\Nancy Nagy Zaky Hennawi\Project_of_MVC\StudentManagementSystem\StudentManagementSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\21e32256-3ec9-42a6-9a8c-60aa69f8a381.jpeg
+wwwroot\images\625e3985-6a40-41f9-8365-deafd26fe89b.jpeg
+wwwroot\images\76bbd1b5-d520-41e5-b36d-c35cae7b9a90.jpeg
+wwwroot\images\8126afa9-9627-4acb-b00e-2a1deed1cb03.jpeg
+wwwroot\images\boy.jpeg
+wwwroot\images\dea41c1d-b652-45b5-9a73-33e1e5dd5117.jpeg
+wwwroot\images\df904473-7b4b-47f0-947f-de0d55afc615.jpeg
+wwwroot\images\download (1).jpeg
+wwwroot\images\e2f77228-452a-4a29-961f-518bd45da00a.jpeg
+wwwroot\images\girl.jpeg
+wwwroot\images\home.jpg
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
